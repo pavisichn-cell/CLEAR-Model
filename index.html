@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CLEAR Model Accordion – Courageous Conversations</title>
+<style>
+body {
+    background-color: #FFFFFF;
+    font-family: Arial, sans-serif;
+}
+.container {
+    width: 680px;
+    height: 600px;
+    background-color: #F2F2F2;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 8px;
+}
+h1 {
+    font-size: 20px;
+    color: #08093E;
+    margin-bottom: 12px;
+}
+.accordion {
+    background-color: #08093E;
+    color: #FFFFFF;
+    cursor: pointer;
+    padding: 14px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    outline: none;
+    font-size: 16px;
+    margin-top: 10px;
+    border-radius: 4px;
+}
+.accordion:hover {
+    background-color: #0A0c4F;
+}
+.panel {
+    display: none;
+    background-color: #FFFFFF;
+    color: #161617;
+    padding: 14px;
+    margin-top: 4px;
+    border-radius: 4px;
+}
+.panel h2 {
+    font-size: 16px;
+    color: #12195B;
+    margin-top: 0;
+}
+.panel p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+ul {
+    padding-left: 18px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Courageous Conversations Using the CLEAR Coaching Model</h1>
+
+<button class="accordion">Key Steps in the CLEAR Model</button>
+<div class="panel">
+<h2>Structuring a Courageous Coaching Conversation</h2>
+<ul>
+<li><strong>Contract:</strong> Agree on the purpose of the conversation, expectations, and how you will work together.</li>
+<li><strong>Listen:</strong> Listen carefully to understand the other person’s perspective without interruption or judgement.</li>
+<li><strong>Explore:</strong> Explore the issue in more depth, including impacts, assumptions, and contributing factors.</li>
+<li><strong>Action:</strong> Agree on clear and practical actions that address the issue.</li>
+<li><strong>Review:</strong> Confirm follow-up, accountability, and how progress will be reviewed.</li>
+</ul>
+<p>The CLEAR model provides structure while maintaining respect and shared responsibility.</p>
+</div>
+
+<button class="accordion">Scenario 1: Microaggression</button>
+<div class="panel">
+<h2>Conversation with John</h2>
+<p><strong>Contract:</strong> Confirm the discussion is about respectful and inclusive behaviour.</p>
+<p><strong>Listen:</strong> Invite John to explain his perspective on the interaction with Andrew.</p>
+<p><strong>Explore:</strong> Discuss the impact of the behaviour on Andrew and the team.</p>
+<p><strong>Action:</strong> Agree on specific behaviours that demonstrate inclusion and respect.</p>
+<p><strong>Review:</strong> Confirm how and when progress will be reviewed.</p>
+</div>
+
+<button class="accordion">Scenario 2: Missed Deadlines</button>
+<div class="panel">
+<h2>Conversation with Jasmine</h2>
+<p><strong>Contract:</strong> Clarify that the focus is on improving reliability and team outcomes.</p>
+<p><strong>Listen:</strong> Ask Jasmine what is affecting her ability to meet deadlines.</p>
+<p><strong>Explore:</strong> Examine workload, priorities, and impacts on others.</p>
+<p><strong>Action:</strong> Agree on planning and prioritisation actions.</p>
+<p><strong>Review:</strong> Schedule a follow-up to review progress.</p>
+</div>
+
+<button class="accordion">Scenario 3: Interrupting in Meetings</button>
+<div class="panel">
+<h2>Conversation with Janice</h2>
+<p><strong>Contract:</strong> State the intention to support effective and respectful board meetings.</p>
+<p><strong>Listen:</strong> Invite Janice to reflect on her experience of the meeting.</p>
+<p><strong>Explore:</strong> Discuss how interruptions affected other board members.</p>
+<p><strong>Action:</strong> Agree on strategies to ensure balanced participation.</p>
+<p><strong>Review:</strong> Confirm how behaviour will be reviewed in future meetings.</p>
+</div>
+</div>
+
+<script>
+var acc = document.getElementsByClassName("accordion");
+for (var i = 0; i < acc.length; i++) {
+  acc[i].addEventListener("click", function() {
+    var panel = this.nextElementSibling;
+    panel.style.display = panel.style.display === "block" ? "none" : "block";
+  });
+}
+</script>
+</body>
+</html>
